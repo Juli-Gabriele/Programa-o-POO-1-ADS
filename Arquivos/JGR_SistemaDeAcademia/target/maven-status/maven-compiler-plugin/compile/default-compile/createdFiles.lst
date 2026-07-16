@@ -1,0 +1,10 @@
+com\poo\jgr_sistemadeacademia\Util\JGR_LerArquivo.class
+com\poo\jgr_sistemadeacademia\JGR_SistemaDeAcademia.class
+com\poo\jgr_sistemadeacademia\Menu\JGR_AcademiaMenu.class
+com\poo\jgr_sistemadeacademia\Models\JGR_AcademiaPr.class
+com\poo\jgr_sistemadeacademia\Models\JGR_AcademiaOn.class
+com\poo\jgr_sistemadeacademia\Models\JGR_Modalidade.class
+com\poo\jgr_sistemadeacademia\Models\JGR_Academia.class
+com\poo\jgr_sistemadeacademia\Util\JGR_EscreverArquivo.class
+com\poo\jgr_sistemadeacademia\BO\JGR_AcademiaBO.class
+com\poo\jgr_sistemadeacademia\DAO\JGR_AcademiaDAO.class

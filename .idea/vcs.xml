@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Arquivos/Biblioteca" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Arquivos/JGR_PessoaVeiculo" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Arquivos/PrJ_JGR_ClientePedido" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Arquivos/PrjClinicaVeterinaria" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Arquivos/PrjExemploHeranca" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Arquivos/PrjTimes" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/ProjetosBanco/PrjExercicioMoodle" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/ProjetosBanco/SistemaDePedidos" vcs="Git" />
+  </component>
+</project>

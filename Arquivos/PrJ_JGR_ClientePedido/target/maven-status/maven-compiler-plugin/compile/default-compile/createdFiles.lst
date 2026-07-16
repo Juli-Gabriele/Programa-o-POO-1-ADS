@@ -1,0 +1,10 @@
+com\poo\prj_jgr_clientepedido\JGR_ClienteBo.class
+com\poo\prj_jgr_clientepedido\JGR_Pedido.class
+com\poo\prj_jgr_clientepedido\JGR_PedidoOnline.class
+com\poo\prj_jgr_clientepedido\JGR_PedidoPresencial.class
+com\poo\prj_jgr_clientepedido\JGR_Cliente.class
+com\poo\prj_jgr_clientepedido\JGR_ClienteDao.class
+com\poo\prj_jgr_clientepedido\Util\JGR_EscreverArquivo.class
+com\poo\prj_jgr_clientepedido\Util\JGR_LerArquivo.class
+com\poo\prj_jgr_clientepedido\PrJ_JGR_ClientePedido.class
+com\poo\prj_jgr_clientepedido\JGR_Menu.class

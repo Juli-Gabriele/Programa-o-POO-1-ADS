@@ -1,0 +1,8 @@
+com\mycompany\prjexerciciomoodle\models\Pessoa.class
+com\mycompany\prjexerciciomoodle\models\Veiculo.class
+com\mycompany\prjexerciciomoodle\PrjExercicioMoodle.class
+com\mycompany\prjexerciciomoodle\bo\PessoaBO.class
+com\mycompany\prjexerciciomoodle\util\LerArquivo.class
+com\mycompany\prjexerciciomoodle\dao\PessoaDAO.class
+com\mycompany\prjexerciciomoodle\util\EscreverArquivo.class
+com\mycompany\prjexerciciomoodle\menu\Menu.class

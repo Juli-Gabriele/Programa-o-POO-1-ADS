@@ -1,0 +1,7 @@
+com\poo\prjbd_fornecedores_poo1\DAO\ContatoDAO.class
+com\poo\prjbd_fornecedores_poo1\DAO\FornecedorDAO.class
+com\poo\prjbd_fornecedores_poo1\Models\Fornecedor.class
+com\poo\prjbd_fornecedores_poo1\BO\FornecedorBO.class
+com\poo\prjbd_fornecedores_poo1\PrjBD_Fornecedores_POO1.class
+com\poo\prjbd_fornecedores_poo1\Models\Contato.class
+com\poo\prjbd_fornecedores_poo1\Util\Conexao.class

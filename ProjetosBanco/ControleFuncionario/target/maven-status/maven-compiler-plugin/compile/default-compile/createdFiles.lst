@@ -1,0 +1,15 @@
+com\poo\jgr_controlefuncionario\Util\JGR_Conexao.class
+com\poo\jgr_controlefuncionario\DAO\JGR_AreaDAO.class
+com\poo\jgr_controlefuncionario\CRUD\JGR_CRUDFinal.class
+com\poo\jgr_controlefuncionario\Models\JGR_Area.class
+com\poo\jgr_controlefuncionario\DAO\JGR_funcionarioDAO.class
+com\poo\jgr_controlefuncionario\Models\JGR_funcionario.class
+com\poo\jgr_controlefuncionario\CRUD\JGR_CRUDarea.class
+com\poo\jgr_controlefuncionario\JGR_ControleFuncionario.class
+com\poo\jgr_controlefuncionario\Models\JGR_Departamento.class
+com\poo\jgr_controlefuncionario\CRUD\JGR_CrudFun.class
+com\poo\jgr_controlefuncionario\DAO\JGR_DepartamentoDAO.class
+com\poo\jgr_controlefuncionario\BO\JGR_AreaBO.class
+com\poo\jgr_controlefuncionario\BO\JGR_DepartamentoBO.class
+com\poo\jgr_controlefuncionario\CRUD\JGR_CrudDEp.class
+com\poo\jgr_controlefuncionario\BO\JGR_FuncionarioBo.class

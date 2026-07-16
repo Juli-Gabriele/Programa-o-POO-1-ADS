@@ -1,0 +1,5 @@
+com\poo\prj_exemplo_bancodedados\Dao\PessoaDao.class
+com\poo\prj_exemplo_bancodedados\Util\Conexao.class
+com\poo\prj_exemplo_bancodedados\models\Pessoa.class
+com\poo\prj_exemplo_bancodedados\BO\PessoaBO.class
+com\poo\prj_exemplo_bancodedados\Prj_Exemplo_BancoDeDados.class

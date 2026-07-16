@@ -1,0 +1,11 @@
+com\poo\jgr_sistemaprodutoscategoria1n\DAO\JGR_CategoriaDAO.class
+com\poo\jgr_sistemaprodutoscategoria1n\BO\JGR_CategoriaBO.class
+com\poo\jgr_sistemaprodutoscategoria1n\CRUD\JGR_CRUPproduto.class
+com\poo\jgr_sistemaprodutoscategoria1n\Models\JGR_Categoria.class
+com\poo\jgr_sistemaprodutoscategoria1n\CRUD\JGR_CrudFinal.class
+com\poo\jgr_sistemaprodutoscategoria1n\JGR_Util\JGR_Conexao.class
+com\poo\jgr_sistemaprodutoscategoria1n\Models\JGR_Produtos.class
+com\poo\jgr_sistemaprodutoscategoria1n\CRUD\JGR_CRUDcategoria.class
+com\poo\jgr_sistemaprodutoscategoria1n\BO\JGR_ProdutoBo.class
+com\poo\jgr_sistemaprodutoscategoria1n\JGR_SistemaProdutosCategoria1N.class
+com\poo\jgr_sistemaprodutoscategoria1n\DAO\JGR_ProdutoDAO.class

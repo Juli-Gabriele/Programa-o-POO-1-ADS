@@ -1,0 +1,6 @@
+com\poo\gerenciamentoveiculos\GerenciamentoVeiculos.class
+com\poo\gerenciamentoveiculos\BO\VeiculoBO.class
+com\poo\gerenciamentoveiculos\Dao\VeiculoDAO.class
+com\poo\gerenciamentoveiculos\models\Veiculo.class
+com\poo\gerenciamentoveiculos\Menu\Menu.class
+com\poo\gerenciamentoveiculos\util\Conexao.class

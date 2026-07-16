@@ -1,0 +1,10 @@
+com\poo\jgr_pessoaveiculo\models\JGR_Fisica.class
+com\poo\jgr_pessoaveiculo\models\JGR_Juridica.class
+com\poo\jgr_pessoaveiculo\Menu\JGR_Menu.class
+com\poo\jgr_pessoaveiculo\DAO\JGR_ProprietárioDAO.class
+com\poo\jgr_pessoaveiculo\JGR_PessoaVeiculo.class
+com\poo\jgr_pessoaveiculo\BO\JGR_PropBO.class
+com\poo\jgr_pessoaveiculo\models\JGR_Veiculos.class
+com\poo\jgr_pessoaveiculo\Util\JGR_LerArquivo.class
+com\poo\jgr_pessoaveiculo\Util\JGR_EscreverArquivo.class
+com\poo\jgr_pessoaveiculo\models\JGR_Proprietario.class

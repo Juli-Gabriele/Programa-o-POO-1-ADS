@@ -1,0 +1,5 @@
+br\edu\iftm\model\Livro.class
+br\edu\iftm\util\ConexaoMySQL.class
+br\edu\iftm\LivroCRUD.class
+br\edu\iftm\service\LivroService.class
+br\edu\iftm\DAO\LivroDAO.class

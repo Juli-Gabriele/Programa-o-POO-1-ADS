@@ -1,0 +1,10 @@
+com\poo\jgr_biblioteca\Models\JGR_LivroDigital.class
+com\poo\jgr_biblioteca\Models\JGR_LivroFisico.class
+com\poo\jgr_biblioteca\Models\JGR_Livro.class
+com\poo\jgr_biblioteca\JGR_Biblioteca.class
+com\poo\jgr_biblioteca\Menu\JGR_Menu.class
+com\poo\jgr_biblioteca\UtIl\JGR_EscreverArquivo.class
+com\poo\jgr_biblioteca\DAO\JGR_BibliotecaDAO.class
+com\poo\jgr_biblioteca\BO\JGR_BO.class
+com\poo\jgr_biblioteca\UtIl\JGR_LerArquivo.class
+com\poo\jgr_biblioteca\Models\JGR_Bibliotecas.class

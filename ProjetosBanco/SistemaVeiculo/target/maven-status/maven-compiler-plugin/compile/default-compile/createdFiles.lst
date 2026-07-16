@@ -1,0 +1,15 @@
+com\poo\sistemaveiculo\Models\JGR_Peca.class
+com\poo\sistemaveiculo\BO\JGR_VeiculoBO.class
+com\poo\sistemaveiculo\BO\JGR_VeiculoPecaBO.class
+com\poo\sistemaveiculo\SistemaVeiculo.class
+com\poo\sistemaveiculo\DAO\JGR_VeiculoDAO.class
+com\poo\sistemaveiculo\Util\JGR_Conexao.class
+com\poo\sistemaveiculo\BO\JGR_BO_Peca.class
+com\poo\sistemaveiculo\DAO\JGR_PecaDAO.class
+com\poo\sistemaveiculo\Models\JGR_Veiculo.class
+com\poo\sistemaveiculo\JGR_CRUD\JGR_CRUD_VeiculoPeca.class
+com\poo\sistemaveiculo\DAO\JGR_VeiculoPecaDAO.class
+com\poo\sistemaveiculo\JGR_CRUD\JGR_CRUDF.class
+com\poo\sistemaveiculo\JGR_CRUD\JGR_CRUD_Veiculo.class
+com\poo\sistemaveiculo\JGR_CRUD\JGR_CRUD_Peca.class
+com\poo\sistemaveiculo\Models\JGR_VeiculoPeca.class

@@ -1,0 +1,7 @@
+com\poo\jgr_provarevisao\Models\JGR_Carga.class
+com\poo\jgr_provarevisao\Models\JGR_Silo.class
+com\poo\jgr_provarevisao\JGR_ProvaRevisao.class
+com\poo\jgr_provarevisao\Util\JGR_Conexao.class
+com\poo\jgr_provarevisao\DAO\JGR_CoperativaDAO.class
+com\poo\jgr_provarevisao\BO\JGR_CooperativaBO.class
+com\poo\jgr_provarevisao\Menu\JGR_Menu.class

@@ -1,0 +1,8 @@
+com\poo\jogorpg_personagens\Models\Personagem.class
+com\poo\jogorpg_personagens\Models\Guerreiro.class
+com\poo\jogorpg_personagens\Interface\Magia.class
+com\poo\jogorpg_personagens\Models\Grifo.class
+com\poo\jogorpg_personagens\Interface\CombateCorpoACorpo.class
+com\poo\jogorpg_personagens\Models\Mago.class
+com\poo\jogorpg_personagens\Interface\Voar.class
+com\poo\jogorpg_personagens\JogoRPG_Personagens.class

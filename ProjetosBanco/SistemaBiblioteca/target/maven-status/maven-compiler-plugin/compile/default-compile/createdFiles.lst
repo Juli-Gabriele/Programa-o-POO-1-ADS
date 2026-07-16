@@ -1,0 +1,9 @@
+com\poo\jgr_bibliotecarevisao\Menu\JGR_Menu.class
+com\poo\jgr_bibliotecarevisao\BO\JGR_bibliotecaBO.class
+com\poo\jgr_bibliotecarevisao\JGR_BibliotecaRevisao.class
+com\poo\jgr_bibliotecarevisao\Util\JGR_Conexao.class
+com\poo\jgr_bibliotecarevisao\Models\JGR_Livro_Acervo.class
+com\poo\jgr_bibliotecarevisao\Models\JGR_Aluno.class
+com\poo\jgr_bibliotecarevisao\DAO\JGR_BibliotecaDAO.class
+com\poo\jgr_bibliotecarevisao\Models\JGR_Emprestimo.class
+com\poo\jgr_bibliotecarevisao\Models\JGR_Emprestimo_Livro.class

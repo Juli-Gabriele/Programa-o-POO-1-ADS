@@ -1,0 +1,10 @@
+com\poo\jgr_fazenda\Menu\JGR_Menu.class
+com\poo\jgr_fazenda\models\JGR_Pecuaria.class
+com\poo\jgr_fazenda\Util\JGR_EscreverArquivo.class
+com\poo\jgr_fazenda\BO\JGR_FazendaBo.class
+com\poo\jgr_fazenda\models\JGR_Agricultura.class
+com\poo\jgr_fazenda\DAO\JGR_FazendaDAO.class
+com\poo\jgr_fazenda\models\JGR_Fazendas.class
+com\poo\jgr_fazenda\models\JGR_Atividade.class
+com\poo\jgr_fazenda\Util\JGR_LerArquivo.class
+com\poo\jgr_fazenda\JGR_Fazenda.class
